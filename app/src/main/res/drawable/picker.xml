@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/field"/>
+    <item android:gravity="end|center_vertical" android:right="6dp" android:drawable="@drawable/ic_down"/>
+</layer-list>

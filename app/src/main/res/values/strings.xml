@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">Последний сейв</string>
+    <string name="subtitle">Дневник совместных прохождений</string>
+    <string name="author">Об авторе</string>
+    <string name="back">Назад</string>
+    <string name="all_games">Все прохождения</string>
+    <string name="new_game">Новое прохождение</string>
+    <string name="edit_game">Изменить прохождение</string>
+    <string name="last">Последняя запись</string>
+    <string name="total">Всего</string>
+    <string name="active">В игре</string>
+    <string name="done">Пройдено</string>
+    <string name="no_games">Дневник пока пуст. Добавьте первое прохождение.</string>
+    <string name="no_found">Ничего не найдено. Измените запрос или статус.</string>
+    <string name="search">Поиск по игре или миру</string>
+    <string name="status">Статус</string>
+    <string name="sort">Порядок</string>
+    <string name="title">Название игры</string>
+    <string name="world">Название мира</string>
+    <string name="partner">Напарник</string>
+    <string name="optional">Можно пропустить</string>
+    <string name="solo">Одиночная игра</string>
+    <string name="save">Сохранить</string>
+    <string name="edit">Изменить</string>
+    <string name="remove">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="del_game">Удалить прохождение «%1$s» и всю его историю?</string>
+    <string name="del_session">Удалить эту запись из истории?</string>
+    <string name="history">История сессий</string>
+    <string name="new_session">Новая сессия</string>
+    <string name="edit_session">Изменить сессию</string>
+    <string name="place">Где остановились</string>
+    <string name="result">Что успели сделать</string>
+    <string name="plan">План на следующую игру</string>
+    <string name="no_plan">План пока не записан</string>
+    <string name="no_session">Сессий пока нет. После игры запишите, где остановились и что хотите сделать дальше.</string>
+    <string name="needed">Заполните это поле</string>
+    <string name="detail">Прохождение</string>
+    <string name="player">Напарник — %1$s</string>
+    <string name="date_format">dd.MM.yyyy</string>
+    <string name="name">Емельянов Алексей Сергеевич</string>
+    <string name="group">Группа 403ИС-23</string>
+    <string name="about">Индивидуальный проект на тему «Последний сейв. Дневник совместных прохождений» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовил студент Емельянов Алексей Сергеевич группы 403ИС-23.\n\nРуководитель проекта Кусков Фёдор Витальевич.</string>
+    <string name="last_game">Недавнее прохождение</string>
+    <string name="library">Мои прохождения</string>
+    <string name="next">В следующий раз</string>
+    <string name="open">Открыть прохождение</string>
+    <string name="count">%1$d</string>
+    <string name="location_hint">Например, Роузвуд</string>
+    <string name="title_hint">Например, Project Zomboid</string>
+    <string name="world_hint">Например, Выживание вдвоём</string>
+    <string name="result_hint">Коротко об итогах игры</string>
+    <string name="hint_session">Нажмите на запись, чтобы изменить или удалить её.</string>
+    <string name="filter">Отбор по статусу</string>
+    <string name="avatar">Аватар автора</string>
+    <string name="sort_name">Сортировка</string>
+    <string-array name="statuses">
+        <item>В процессе</item>
+        <item>На паузе</item>
+        <item>Пройдено</item>
+    </string-array>
+    <string-array name="filters">
+        <item>Все статусы</item>
+        <item>В процессе</item>
+        <item>На паузе</item>
+        <item>Пройдено</item>
+    </string-array>
+    <string-array name="sorts">
+        <item>Сначала новые</item>
+        <item>По названию</item>
+    </string-array>
+    <string-array name="sample_first">
+        <item>Project Zomboid</item>
+        <item>Выживание вдвоём</item>
+        <item>Дима</item>
+        <item>Окраина Роузвуда</item>
+        <item>Нашли машину и заправили её.</item>
+        <item>Выбрать место для базы.</item>
+        <item>Роузвуд</item>
+        <item>Обустроили базу в пожарной части.</item>
+        <item>Найти генератор.</item>
+    </string-array>
+    <string-array name="sample_second">
+        <item>Terraria</item>
+        <item>Подземный город</item>
+        <item>Максим</item>
+    </string-array>
+    <string-array name="sample_third">
+        <item>It Takes Two</item>
+        <item>Семейная история</item>
+        <item>Аня</item>
+    </string-array>
+</resources>

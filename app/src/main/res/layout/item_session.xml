@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/Panel" android:foreground="?android:attr/selectableItemBackground">
+    <TextView style="@style/Small" android:textColor="@color/violet" android:id="@+id/date"/>
+    <TextView style="@style/Header" android:layout_marginTop="6dp" android:drawableEnd="@drawable/ic_next" android:id="@+id/place"/>
+    <TextView style="@style/Text" android:layout_marginTop="6dp" android:id="@+id/result"/>
+    <TextView style="@style/Label" android:textColor="@color/violet" android:text="@string/next"/>
+    <TextView style="@style/Text" android:id="@+id/plan"/>
+</LinearLayout>

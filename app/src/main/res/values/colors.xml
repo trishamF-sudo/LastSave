@@ -1,0 +1,14 @@
+<resources>
+    <color name="bg">#11121D</color>
+    <color name="panel">#1D1F30</color>
+    <color name="line">#34364B</color>
+    <color name="violet">#B6A1FF</color>
+    <color name="main">#B99FFF</color>
+    <color name="ink">#21163F</color>
+    <color name="white">#F7F6FF</color>
+    <color name="muted">#BABBD1</color>
+    <color name="green">#73E2BE</color>
+    <color name="amber">#FFD18D</color>
+    <color name="red">#FF9BAA</color>
+    <color name="input">#191B2A</color>
+</resources>
